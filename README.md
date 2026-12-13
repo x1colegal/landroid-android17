@@ -1,23 +1,23 @@
 # Landroid
 
-Versão independente do Landroid extraída do módulo CinnamonBun do Android Easter Eggs. O jogo abre pelo launcher com o pacote `com.dede.android_eggs`.
+Standalone version of Landroid from the CinnamonBun module of Android Easter Eggs. The game opens from the launcher and uses the package name `com.dede.android_eggs`.
 
-- Android mínimo: Android 14 (API 34)
-- SDK de compilação: Android 17 (API 37)
-- SDK alvo: 34
+- Minimum Android version — Android 14 (API 34)
+- Compile SDK — Android 17 (API 37)
+- Target SDK — 34
 
-Com JDK 21, Gradle 9.7.1, Android SDK Platform 37 e Build Tools 36.0.0 instalados, execute na raiz do projeto:
+With JDK 21, Gradle 9.7.1, Android SDK Platform 37, and Build Tools 36.0.0 installed, run this command from the project root.
 
 ```sh
 gradle :app:assembleDebug
 ```
 
-O APK de depuração é gerado em `app/build/outputs/apk/debug/app-debug.apk`. O Gradle usa Google Maven e Maven Central para resolver as dependências.
+The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. Gradle resolves dependencies from Google Maven and Maven Central.
 
-Fonte original: https://github.com/hushenghao/AndroidEasterEggs/tree/8cb238369fbaadfa5d585adcd9fcd381d605d6ad/eggs/CinnamonBun
+[Original CinnamonBun source](https://github.com/hushenghao/AndroidEasterEggs/tree/8cb238369fbaadfa5d585adcd9fcd381d605d6ad/eggs/CinnamonBun)
 
-O botão AUTO alterna o piloto automático. O app usa as notificações de voo com permissão do usuário e preserva os requisitos de API das notificações promovidas e de progresso.
+The **AUTO** button toggles autopilot. Flight notifications require user permission. Promoted notifications and progress indicators depend on the Android version.
 
-O filtro `com.android.internal.category.PLATLOGO` permite que o sistema encontre o jogo após segurar o logo do Easter Egg. A seleção entre atividades disponíveis depende do Android do aparelho.
+The `com.android.internal.category.PLATLOGO` intent filter lets Android find the game after you long-press the Easter egg logo. Android determines which activity opens when multiple activities match.
 
-O serviço `DreamUniverse` é habilitado na instalação e registra o Landroid como protetor de tela com piloto automático.
+The `DreamUniverse` service is enabled at installation and registers Landroid as a screensaver with autopilot.
