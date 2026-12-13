@@ -1,0 +1,3 @@
+Gradle :app:assembleDebug concluído com sucesso.
+APK verificado com apksigner (assinatura v2), zipalign e AAPT2.
+Execução em aparelho físico não testada.
