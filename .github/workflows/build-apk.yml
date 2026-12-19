@@ -32,6 +32,7 @@ jobs:
           echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
           curl -fsSL --retry 3 https://dl.google.com/android/repository/platform-37.0_r02.zip -o platform.zip
           curl -fsSL --retry 3 https://dl.google.com/android/repository/build-tools_r36_linux.zip -o tools.zip
+          mkdir -p "$ANDROID_HOME/platforms" "$ANDROID_HOME/build-tools"
           unzip -q platform.zip -d "$ANDROID_HOME/platforms"
           unzip -q tools.zip -d "$ANDROID_HOME/build-tools"
           mv "$ANDROID_HOME/platforms/android-37.0" "$ANDROID_HOME/platforms/android-37"
