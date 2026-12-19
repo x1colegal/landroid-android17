@@ -5,7 +5,7 @@
 
     <application
         android:allowBackup="false"
-        android:icon="@drawable/cinnamon_bun_android17_patch_adaptive"
+        android:icon="@drawable/android17_patch_adaptive"
         android:label="Landroid"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:usesCleartextTraffic="false">
@@ -15,7 +15,7 @@
             android:exported="true"
             android:label="Landroid"
             android:screenOrientation="unspecified"
-            android:theme="@style/cinnamon_bun_Theme.Landroid">
+            android:theme="@style/Theme.Landroid">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -28,10 +28,10 @@
         </activity>
         <service
             android:name=".landroid.DreamUniverse"
-            android:description="@string/cinnamon_bun_dream_description"
+            android:description="@string/dream_description"
             android:enabled="true"
             android:exported="true"
-            android:icon="@drawable/cinnamon_bun_android17_patch_adaptive"
+            android:icon="@drawable/android17_patch_adaptive"
             android:label="Landroid"
             android:permission="android.permission.BIND_DREAM_SERVICE">
             <intent-filter>
@@ -40,7 +40,7 @@
             </intent-filter>
             <meta-data
                 android:name="android.service.dream"
-                android:resource="@xml/cinnamon_bun_landroid_dream" />
+                android:resource="@xml/landroid_dream" />
         </service>
     </application>
 </manifest>

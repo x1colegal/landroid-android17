@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
 import androidx.compose.ui.graphics.Path
 

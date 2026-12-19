@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
-import com.android_cinnamon_bun.egg.R
+import com.android.egg.R
 import android.content.res.Resources
 import kotlin.random.Random
 
@@ -26,16 +26,16 @@ const val NUMBER_PROB = 0.3f
 const val RARE_PROB = 0.05f
 
 class Namer(resources: Resources) {
-    private val planetDescriptors = Bag(resources.getStringArray(R.array.cinnamon_bun_planet_descriptors))
-    private val lifeDescriptors = Bag(resources.getStringArray(R.array.cinnamon_bun_life_descriptors))
-    private val anyDescriptors = Bag(resources.getStringArray(R.array.cinnamon_bun_any_descriptors))
-    private val atmoDescriptors = Bag(resources.getStringArray(R.array.cinnamon_bun_atmo_descriptors))
+    private val planetDescriptors = Bag(resources.getStringArray(R.array.planet_descriptors))
+    private val lifeDescriptors = Bag(resources.getStringArray(R.array.life_descriptors))
+    private val anyDescriptors = Bag(resources.getStringArray(R.array.any_descriptors))
+    private val atmoDescriptors = Bag(resources.getStringArray(R.array.atmo_descriptors))
 
-    private val planetTypes = Bag(resources.getStringArray(R.array.cinnamon_bun_planet_types))
-    private val constellations = Bag(resources.getStringArray(R.array.cinnamon_bun_constellations))
-    private val constellationsRare = Bag(resources.getStringArray(R.array.cinnamon_bun_constellations_rare))
-    private val suffixes = Bag(resources.getStringArray(R.array.cinnamon_bun_star_suffixes))
-    private val suffixesRare = Bag(resources.getStringArray(R.array.cinnamon_bun_star_suffixes_rare))
+    private val planetTypes = Bag(resources.getStringArray(R.array.planet_types))
+    private val constellations = Bag(resources.getStringArray(R.array.constellations))
+    private val constellationsRare = Bag(resources.getStringArray(R.array.constellations_rare))
+    private val suffixes = Bag(resources.getStringArray(R.array.star_suffixes))
+    private val suffixesRare = Bag(resources.getStringArray(R.array.star_suffixes_rare))
 
     private val planetTable = RandomTable(0.75f to planetDescriptors, 0.25f to anyDescriptors)
 
@@ -61,10 +61,10 @@ class Namer(resources: Resources) {
             0.1f to "(^*!%@##!!",
         )
 
-    private var activities = Bag(resources.getStringArray(R.array.cinnamon_bun_activities))
-    private var floraGenericPlurals = Bag(resources.getStringArray(R.array.cinnamon_bun_flora_generic_plurals))
-    private var faunaGenericPlurals = Bag(resources.getStringArray(R.array.cinnamon_bun_fauna_generic_plurals))
-    private var atmoGenericPlurals = Bag(resources.getStringArray(R.array.cinnamon_bun_atmo_generic_plurals))
+    private var activities = Bag(resources.getStringArray(R.array.activities))
+    private var floraGenericPlurals = Bag(resources.getStringArray(R.array.flora_generic_plurals))
+    private var faunaGenericPlurals = Bag(resources.getStringArray(R.array.fauna_generic_plurals))
+    private var atmoGenericPlurals = Bag(resources.getStringArray(R.array.atmo_generic_plurals))
 
     fun describePlanet(rng: Random): String {
         return planetTable.roll(rng).pull(rng) + " " + planetTypes.pull(rng)

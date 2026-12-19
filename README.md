@@ -1,23 +1,24 @@
 # Landroid
 
-Standalone version of Landroid from the CinnamonBun module of Android Easter Eggs. The game opens from the launcher and uses the package name `com.dede.android_eggs`.
+Standalone build of the Android 17 Landroid Easter egg for Android 14 and later. The game, autopilot, and screensaver come from the [AOSP Android 17 release 2 source](https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-17.0.0_r2/packages/EasterEgg/).
 
-- Minimum Android version — Android 14 (API 34)
-- Compile SDK — Android 17 (API 37)
-- Target SDK — 34
+Upstream revision `008444ab4b0b846a884dcbe6de97d8d5cd4e7451`.
 
-With JDK 21, Gradle 9.7.1, Android SDK Platform 37, and Build Tools 36.0.0 installed, run this command from the project root.
+- Application ID `com.x1co.android.easteregg`
+- Minimum SDK 34, compile SDK 37, target SDK 34
+
+[Download the APK from GitHub Releases](https://github.com/x1colegal/landroid-android17/releases/latest).
+
+Open **Landroid** from the launcher and tap **AUTO** to toggle autopilot. Select **Landroid** in Android's screensaver settings to watch the ship fly on autopilot. The app also registers for Android's `PLATLOGO` intent. The device decides which activity opens when multiple apps match.
+
+Flight progress notifications use Android 16 or later and require notification permission. Promoted notifications require Android 16.1 or later.
+
+## Build
+
+Install JDK 21, Gradle 9.7.1, Android SDK Platform 37, and Android SDK Build Tools 36.0.0. Set `ANDROID_HOME` and run this command from the project root.
 
 ```sh
 gradle :app:assembleDebug
 ```
 
 The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. Gradle resolves dependencies from Google Maven and Maven Central.
-
-[Original CinnamonBun source](https://github.com/hushenghao/AndroidEasterEggs/tree/8cb238369fbaadfa5d585adcd9fcd381d605d6ad/eggs/CinnamonBun)
-
-The **AUTO** button toggles autopilot. Flight notifications require user permission. Promoted notifications and progress indicators depend on the Android version.
-
-The `com.android.internal.category.PLATLOGO` intent filter lets Android find the game after you long-press the Easter egg logo. Android determines which activity opens when multiple activities match.
-
-The `DreamUniverse` service is enabled at installation and registers Landroid as a screensaver with autopilot.

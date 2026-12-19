@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
 import android.os.Build
 import androidx.compose.foundation.layout.Spacer
@@ -41,11 +41,13 @@ import androidx.compose.ui.node.ModifierNodeElement
 import androidx.compose.ui.node.invalidateDraw
 import androidx.compose.ui.util.lerp
 import androidx.core.math.MathUtils.clamp
-import com.android_cinnamon_bun.egg.flags.Flags.flagFlag
 import kotlinx.coroutines.DisposableHandle
 import java.lang.Float.max
 import kotlin.math.exp
 import kotlin.math.sqrt
+
+// Standalone equivalent of the AOSP flag_flag setting.
+private const val SHOW_LANDING_FLAGS = true
 
 const val DRAW_ORBITS = true
 const val DRAW_GRAVITATIONAL_FIELDS = true
@@ -366,7 +368,7 @@ fun ZoomedDrawScope.drawSpacecraft(ship: Spacecraft) {
 fun ZoomedDrawScope.drawLanding(landing: Landing) {
     val v = landing.planet.pos + Vec2.makeWithAngleMag(landing.angle, landing.planet.radius)
 
-    if (flagFlag()) {
+    if (SHOW_LANDING_FLAGS) {
         val strokeWidth = 2f / zoom
         val height = 80f
         rotateRad(landing.angle, pivot = v) {

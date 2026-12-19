@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
 import android.util.Log
 import androidx.compose.ui.geometry.Offset

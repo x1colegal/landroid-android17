@@ -15,4 +15,4 @@ Copyright (C) 2024 The Android Open Source Project
     limitations under the License.
 -->
 <dream xmlns:android="http://schemas.android.com/apk/res/android"
-    android:previewImage="@drawable/cinnamon_bun_platlogo" />
+    android:previewImage="@drawable/android17_patch_adaptive" />

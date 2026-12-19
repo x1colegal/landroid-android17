@@ -1,3 +1,2 @@
-Gradle :app:assembleDebug concluído com sucesso.
-APK verificado com apksigner (assinatura v2), zipalign e AAPT2.
-Execução em aparelho físico não testada.
+The standalone Android build uses AOSP android-17.0.0_r2.
+The APK registers the Landroid launcher, PLATLOGO activity, and DreamUniverse screensaver.

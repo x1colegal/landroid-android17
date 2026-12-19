@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.android_cinnamon_bun.egg"
+    namespace = "com.android.egg"
     compileSdk { version = release(37) { minorApiLevel = 0 } }
 
     defaultConfig {
-        applicationId = "com.dede.android_eggs"
+        applicationId = "com.x1co.android.easteregg"
         minSdk = 34
         targetSdk = 34
-        versionCode = 4
-        versionName = "17.0-android14"
+        versionCode = 5
+        versionName = "17.0-r2-android14"
     }
 
     buildFeatures { compose = true }

@@ -5,9 +5,11 @@
     <!-- Char Star Field -->
     <!-- V-leet: Harmless -->
     <!-- Contemplating My Orbital Mechanics -->
-    <string name="cinnamon_bun_dream_description" translatable="false">---- AUTOPILOT ENGAGED ----</string>
+    <string name="u_egg_name" translatable="false">Landroid</string>
+    <string name="v_egg_name" translatable="false">Landroid</string>
+    <string name="dream_description" translatable="false">---- AUTOPILOT ENGAGED ----</string>
 
-    <string-array name="cinnamon_bun_planet_descriptors" translatable="false">
+    <string-array name="planet_descriptors" translatable="false">
         <item>earthy</item>
         <item>swamp</item>
         <item>frozen</item>
@@ -42,7 +44,7 @@
         <item>polyhedral</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_life_descriptors" translatable="false">
+    <string-array name="life_descriptors" translatable="false">
         <item>aggressive</item>
         <item>passive-aggressive</item>
         <item>shy</item>
@@ -95,7 +97,7 @@
         <item>enormous</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_any_descriptors" translatable="false">
+    <string-array name="any_descriptors" translatable="false">
         <item>silly</item>
         <item>dangerous</item>
         <item>vast</item>
@@ -184,7 +186,7 @@
         <item>super-effective</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_constellations" translatable="false">
+    <string-array name="constellations" translatable="false">
         <item>Aries</item>
         <item>Taurus</item>
         <item>Gemini</item>
@@ -238,7 +240,7 @@
     </string-array>
 
     <!-- prob: 5% -->
-    <string-array name="cinnamon_bun_constellations_rare" translatable="false">
+    <string-array name="constellations_rare" translatable="false">
         <item>Jandycane</item>
         <item>Zombiegingerbread</item>
         <item>Astro</item>
@@ -264,7 +266,7 @@
     </string-array>
 
     <!-- prob: 75% -->
-    <string-array name="cinnamon_bun_star_suffixes" translatable="false">
+    <string-array name="star_suffixes" translatable="false">
         <item>Alpha</item>
         <item>Beta</item>
         <item>Gamma</item>
@@ -308,7 +310,7 @@
 
     <!-- prob: 5% -->
     <!-- more than one can be appended, with very low prob -->
-    <string-array name="cinnamon_bun_star_suffixes_rare" translatable="false">
+    <string-array name="star_suffixes_rare" translatable="false">
         <item>Serif</item>
         <item>Sans</item>
         <item>Oblique</item>
@@ -323,7 +325,7 @@
         <item>Con Carne</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_planet_types" translatable="false">
+    <string-array name="planet_types" translatable="false">
         <item>planet</item>
         <item>planetoid</item>
         <item>moon</item>
@@ -346,7 +348,7 @@
         <item>ploonet</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_atmo_descriptors" translatable="false">
+    <string-array name="atmo_descriptors" translatable="false">
         <item>toxic</item>
         <item>breathable</item>
         <item>radioactive</item>
@@ -376,7 +378,7 @@
         <item>glitter</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_fauna_generic_plurals" translatable="false">
+    <string-array name="fauna_generic_plurals" translatable="false">
         <item>fauna</item>
         <item>animals</item>
         <item>locals</item>
@@ -389,7 +391,7 @@
         <item>agents</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_flora_generic_plurals" translatable="false">
+    <string-array name="flora_generic_plurals" translatable="false">
         <item>flora</item>
         <item>plants</item>
         <item>flowers</item>
@@ -404,7 +406,7 @@
         <item>algae</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_atmo_generic_plurals" translatable="false">
+    <string-array name="atmo_generic_plurals" translatable="false">
         <item>air</item>
         <item>atmosphere</item>
         <item>clouds</item>
@@ -412,7 +414,7 @@
         <item>gases</item>
     </string-array>
 
-    <string-array name="cinnamon_bun_activities" translatable="false">
+    <string-array name="activities" translatable="false">
         <item>refueling</item>
         <item>sightseeing</item>
         <item>vacationing</item>

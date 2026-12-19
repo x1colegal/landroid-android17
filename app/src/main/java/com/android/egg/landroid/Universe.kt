@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
 import android.util.ArraySet
 import androidx.compose.ui.graphics.Color
@@ -297,11 +297,6 @@ open class Universe(val namer: Namer, randomSeed: Long) : Simulator(randomSeed) 
                     //                        vDiff < 100f
                     ) {
                         val landing = Landing(ship, planet, a, namer.describeActivity(rng, planet))
-                        if (ship.thrust != Vec2.Zero) {
-                            // kill the power
-                            // If the thrust is too low, the spacecraft may enter the interior of the planet
-                            ship.thrust = Vec2.Zero
-                        }
                         ship.landing = landing
                         ship.velocity = planet.velocity
                         add(landing)

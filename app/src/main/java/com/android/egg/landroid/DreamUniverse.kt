@@ -14,8 +14,9 @@
  * limitations under the License.
  */
 
-package com.android_cinnamon_bun.egg.landroid
+package com.android.egg.landroid
 
+import android.os.Build
 import android.service.dreams.DreamService
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.mutableStateOf
@@ -99,7 +100,9 @@ class DreamUniverse : DreamService() {
             Telemetry(universe, showControls = false)
         }
 
-        notifier = UniverseProgressNotifier(this, universe)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.BAKLAVA) {
+            notifier = UniverseProgressNotifier(this, universe)
+        }
 
         composeView.setViewTreeLifecycleOwner(lifecycleOwner)
         composeView.setViewTreeSavedStateRegistryOwner(lifecycleOwner)
@@ -121,7 +124,6 @@ class DreamUniverse : DreamService() {
         super.onDreamingStopped()
         lifecycleOwner.onStop()
     }
-
     override fun onDestroy() {
         notifier?.cancel()
         DYNAMIC_ZOOM = false
